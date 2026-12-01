@@ -1,0 +1,21 @@
+{
+  "extends": [
+    "html-validate:recommended",
+    "html-validate:a11y"
+  ],
+  "rules": {
+    "long-title": "off",
+    "void-style": "off",
+    "attribute-boolean-style": "off",
+    "no-inline-style": "error",
+    "form-dup-name": [
+      "error",
+      {
+        "shared": [
+          "checkbox",
+          "radio"
+        ]
+      }
+    ]
+  }
+}

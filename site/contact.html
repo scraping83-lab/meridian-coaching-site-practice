@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Book a free thirty-minute intro session with a Meridian Coaching coach, or email us. No charge and no follow-up if it is not a fit.">
+  <title>Book a free intro session | Meridian Coaching</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">Meridian Coaching</a>
+    <nav aria-label="Primary">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="coaches.html">Coaches</a></li>
+        <li><a href="pricing.html">Pricing</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+  <section class="hero">
+    <h1>Book a free intro session</h1>
+    <p class="lede">Thirty minutes with a coach to talk about where you are and where you want to be. No charge, no follow-up if it is not for you.</p>
+  </section>
+  <section id="book">
+    <form id="contact-form">
+      <div class="field">
+        <label for="name">Name</label>
+        <input id="name" name="name" type="text" autocomplete="name">
+        <span class="form-error" data-error-for="name"></span>
+      </div>
+      <div class="field">
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" autocomplete="email">
+        <span class="form-error" data-error-for="email"></span>
+      </div>
+      <div class="field">
+        <label for="message">What are you working on?</label>
+        <textarea id="message" name="message"></textarea>
+        <span class="form-error" data-error-for="message"></span>
+      </div>
+      <button type="submit">Request an intro session</button>
+    </form>
+  </section>
+  <section>
+    <h2>Prefer email?</h2>
+    <p>Write to <a href="mailto:hello@meridiancoaching.example">hello@meridiancoaching.example</a> and we will reply within two business days.</p>
+  </section>
+  </main>
+  <footer class="site-footer">
+    <p>Meridian Coaching. Session hours Monday to Friday, 9am to 6pm Central.</p>
+    <nav aria-label="Footer">
+      <a href="pricing.html#faq">Pricing FAQ</a>
+      <a href="contact.html#book">Book a free intro session</a>
+    </nav>
+  </footer>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

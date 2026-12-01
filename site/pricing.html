@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Meridian Coaching plans start at $89 per month with month-to-month billing, a 15 percent annual discount, and optional resume and mock interview add-ons.">
+  <title>Plans and pricing | Meridian Coaching</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">Meridian Coaching</a>
+    <nav aria-label="Primary">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="coaches.html">Coaches</a></li>
+        <li><a href="pricing.html" aria-current="page">Pricing</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+  <section class="hero">
+    <h1>Plans and pricing</h1>
+    <p class="lede">Three plans, month to month, no minimum commitment. Annual billing takes 15 percent off the plan price.</p>
+  </section>
+  <div class="grid">
+    <article class="plan" data-plan="starter" data-price="89">
+      <h2>Starter</h2>
+      <p class="price">$89<span> per month</span></p>
+      <p>One 45-minute session a month. Goal setting, accountability, and a clear plan for the next step.</p>
+    </article>
+    <article class="plan" data-plan="momentum" data-price="199">
+      <h2>Momentum</h2>
+      <p class="price">$199<span> per month</span></p>
+      <p>Four sessions a month plus message access between sessions. For an active search or a promotion push.</p>
+    </article>
+    <article class="plan" data-plan="executive" data-price="449">
+      <h2>Executive</h2>
+      <p class="price">$449<span> per month</span></p>
+      <p>Eight sessions a month, assessment debriefs, and a dedicated coach. For leaders navigating a big transition.</p>
+    </article>
+  </div>
+  <section>
+    <h2>Estimate your monthly total</h2>
+    <form id="calculator" class="calculator">
+      <div class="field">
+        <label for="plan">Plan</label>
+        <select id="plan" name="plan">
+          <option value="starter">Starter</option>
+          <option value="momentum" selected>Momentum</option>
+          <option value="executive">Executive</option>
+        </select>
+      </div>
+      <fieldset>
+        <legend>Billing</legend>
+        <input type="radio" id="billing-monthly" name="billing" value="monthly" checked>
+        <label for="billing-monthly">Monthly</label>
+        <input type="radio" id="billing-annual" name="billing" value="annual">
+        <label for="billing-annual">Annual (15 percent off the plan)</label>
+      </fieldset>
+      <fieldset>
+        <legend>Add-ons</legend>
+        <input type="checkbox" id="addon-resume" name="addons" value="resume">
+        <label for="addon-resume">Resume teardown ($49)</label>
+        <input type="checkbox" id="addon-mock" name="addons" value="mock">
+        <label for="addon-mock">Mock interview ($79)</label>
+      </fieldset>
+      <output id="total" for="plan billing addons" aria-live="polite">Total: $199.00 per month</output>
+      <button type="submit">Update estimate</button>
+    </form>
+  </section>
+  <section id="faq">
+    <h2>Pricing FAQ</h2>
+    <h3>Can I switch plans?</h3>
+    <p>Yes, at the start of any month. Upgrades take effect immediately and we prorate the difference.</p>
+    <h3>What happens to unused sessions?</h3>
+    <p>Sessions roll over for one month. After that they expire, which keeps the pricing honest.</p>
+    <h3>Do you offer a guarantee?</h3>
+    <p>If the intro session is not useful, there is no charge and no follow-up. After that, we ask for a three-month commitment to the goal you set.</p>
+  </section>
+  </main>
+  <footer class="site-footer">
+    <p>Meridian Coaching. Session hours Monday to Friday, 9am to 6pm Central.</p>
+    <nav aria-label="Footer">
+      <a href="pricing.html#faq">Pricing FAQ</a>
+      <a href="contact.html#book">Book a free intro session</a>
+    </nav>
+  </footer>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

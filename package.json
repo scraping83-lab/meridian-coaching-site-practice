@@ -1,0 +1,20 @@
+{
+  "name": "meridian-coaching-site",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Static marketing site for Meridian Coaching, deployed to GitHub Pages.",
+  "scripts": {
+    "test": "node --test",
+    "lint:html": "html-validate \"site/**/*.html\"",
+    "lint:css": "stylelint \"site/**/*.css\"",
+    "lint:js": "eslint site/js"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.16.0",
+    "html-validate": "^11.24.0",
+    "stylelint": "^17.16.0",
+    "stylelint-config-standard": "^40.0.0"
+  }
+}
