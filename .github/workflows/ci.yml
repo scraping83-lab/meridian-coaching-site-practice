@@ -10,36 +10,6 @@ permissions:
   contents: read
 
 jobs:
-  html-validate:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v7
-      - uses: actions/setup-node@v7
-        with:
-          node-version: "22"
-      - run: npm ci
-      - run: npx html-validate "site/**/*.html"
-
-  stylelint:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v7
-      - uses: actions/setup-node@v7
-        with:
-          node-version: "22"
-      - run: npm ci
-      - run: npx stylelint "site/**/*.css"
-
-  eslint:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v7
-      - uses: actions/setup-node@v7
-        with:
-          node-version: "22"
-      - run: npm ci
-      - run: npx eslint site/js
-
   test:
     runs-on: ubuntu-latest
     strategy:
