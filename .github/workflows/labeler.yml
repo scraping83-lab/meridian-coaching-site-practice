@@ -1,0 +1,14 @@
+site:
+  - changed-files:
+      - any-glob-to-any-file: site/**
+tests:
+  - changed-files:
+      - any-glob-to-any-file: tests/**
+workflows:
+  - changed-files:
+      - any-glob-to-any-file: .github/workflows/**
+docs:
+  - changed-files:
+      - any-glob-to-any-file:
+          - README.md
+          - "**/*.md"

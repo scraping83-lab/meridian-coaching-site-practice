@@ -1,0 +1,23 @@
+name: Release
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Package the site
+        run: |
+          cd site
+          zip -r "../meridian-site-${{ github.ref_name }}.zip" .
+      - name: Publish the release
+        uses: softprops/action-gh-release@v3
+        with:
+          files: meridian-site-${{ github.ref_name }}.zip
+          generate_release_notes: true
